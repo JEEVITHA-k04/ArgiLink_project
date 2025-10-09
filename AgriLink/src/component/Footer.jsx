@@ -27,42 +27,42 @@ const Footer = () => {
           </div>
 
           {/* Social Media Section */}
-          {/* <div>
+          <div>
             <h3 className="text-lg font-bold mb-4">Follow Us</h3>
             <div className="flex space-x-4">
               {/* Facebook */}
-              {/* <a 
+              <a 
                 href="#" 
                 className="bg-blue-600 w-10 h-10 rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors"
               >
                 <span className="font-bold">f</span>
-              </a> */}
+              </a>
               
               {/* Instagram */}
-              {/* <a 
+              <a 
                 href="#" 
                 className="bg-pink-600 w-10 h-10 rounded-full flex items-center justify-center hover:bg-pink-700 transition-colors"
               >
                 <span className="font-bold">IG</span>
-              </a> */}
+              </a>
               
               {/* Twitter */}
-              {/* <a 
+              <a 
                 href="#" 
                 className="bg-blue-400 w-10 h-10 rounded-full flex items-center justify-center hover:bg-blue-500 transition-colors"
               >
                 <span className="font-bold">X</span>
-              </a> */}
+              </a> 
               
               {/* LinkedIn */}
-              {/* <a 
+              <a 
                 href="#" 
                 className="bg-blue-800 w-10 h-10 rounded-full flex items-center justify-center hover:bg-blue-900 transition-colors"
               >
                 <span className="font-bold">in</span>
               </a>
             </div>
-          </div> */}``
+          </div>
         </div>
 
         {/* Copyright Section */}
